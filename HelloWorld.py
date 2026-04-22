@@ -1,1 +1,1 @@
-print("ET0735 - DevOps  for ALoT")
+print("ET0735 - DevOps  for ALoT ")
